@@ -1,26 +1,27 @@
 @import "tailwindcss";
 
+/* ============================================================
+   GLOBALS.CSS
+   - This file is required by Next.js App Router
+   - We import Tailwind's three core layers here:
+     * base    → resets & default HTML element styles
+     * components → reusable class groups (optional custom ones)
+     * utilities → all the utility classes like p-4, text-xl, etc.
+   ============================================================ */
+
+/* You can add custom global styles below.
+   Example: custom fonts, CSS variables, scrollbar styles, etc. */
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Define your brand colors as CSS variables here.
+     This makes it easy to update the whole site from one place. */
+  --color-primary: #6366f1;   /* Indigo - main brand color */
+  --color-secondary: #f43f5e; /* Rose - accent color */
+  --color-bg: #0f172a;        /* Dark navy background */
+  --color-text: #f8fafc;      /* Near-white text */
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Smooth scrolling for the whole page (great for anchor links) */
+html {
+  scroll-behavior: smooth;
 }
