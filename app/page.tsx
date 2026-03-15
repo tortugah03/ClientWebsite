@@ -70,7 +70,7 @@ const features: FeatureCard[] = [
           SECTION 1: NAVIGATION BAR
           This is a temporary inline nav. Later you'll extract
           this into its own <Navbar /> component in /components.
-      ===================================================== */}
+      =====================================================++ */}
       <nav
         className="
           fixed top-0 left-0 right-0
